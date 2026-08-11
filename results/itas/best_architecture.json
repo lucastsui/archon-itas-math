@@ -1,0 +1,28 @@
+{
+  "val_accuracy": 0.96,
+  "describe": "gen[grokx1+claudex1+deepseekx1] -> critic(claude) -> rank@top3(claude) -> fuse(claude)",
+  "architecture": {
+    "generator_models": [
+      "grok",
+      "claude",
+      "deepseek"
+    ],
+    "samples_per_model": 1,
+    "use_critic": true,
+    "use_ranker": true,
+    "top_k": 3,
+    "use_fuser": true,
+    "use_verifier": false,
+    "use_unit_tests": false,
+    "unit_test_cap": 5,
+    "critic_model": "claude",
+    "ranker_model": "claude",
+    "fuser_model": "claude",
+    "verifier_model": "claude",
+    "unit_test_model": "claude",
+    "temperature": 0.7,
+    "max_tokens": 4096,
+    "name": "itas_best"
+  },
+  "trial": 0
+}

@@ -1,0 +1,20 @@
+{
+  "claude": {
+    "ok": true,
+    "latency_s": 3.003732919692993,
+    "preview": "OK",
+    "error": null
+  },
+  "grok": {
+    "ok": true,
+    "latency_s": 3.0008301734924316,
+    "preview": "OK",
+    "error": null
+  },
+  "deepseek": {
+    "ok": true,
+    "latency_s": 1.8755090236663818,
+    "preview": "OK",
+    "error": null
+  }
+}

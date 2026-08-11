@@ -1,0 +1,50 @@
+2026-08-08 21:21:01,483 [INFO] archon.rerun_deepseek: DeepSeek smoke: 'We are asked to reply with exactly: OK. So the response should be just "OK".\n\nOK' err=None
+2026-08-08 21:21:01,483 [INFO] archon.math_data: Using cached MATH data at ./data/math500_test.jsonl
+2026-08-08 21:21:01,488 [INFO] archon.math_data: Loaded 500 MATH problems from ./data/math500_test.jsonl
+2026-08-08 21:21:01,489 [INFO] archon.rerun_deepseek: Already done: 27 / 200; remaining: 173; parallel=4
+2026-08-08 21:24:56,366 [INFO] archon.rerun_deepseek: [bare_deepseek] 32/200 batch 5/173 running_acc=87.5% last=test/number_theory/1055.json correct=True
+2026-08-08 21:25:41,040 [INFO] archon.rerun_deepseek: [bare_deepseek] 37/200 batch 10/173 running_acc=86.5% last=test/prealgebra/1908.json correct=True
+2026-08-08 21:28:00,204 [INFO] archon.rerun_deepseek: [bare_deepseek] 42/200 batch 15/173 running_acc=88.1% last=test/intermediate_algebra/446.json correct=True
+2026-08-08 21:31:22,247 [INFO] archon.rerun_deepseek: [bare_deepseek] 47/200 batch 20/173 running_acc=87.2% last=test/algebra/1960.json correct=True
+2026-08-08 21:33:18,807 [INFO] archon.rerun_deepseek: [bare_deepseek] 52/200 batch 25/173 running_acc=82.7% last=test/algebra/1457.json correct=True
+2026-08-08 21:35:18,615 [INFO] archon.rerun_deepseek: [bare_deepseek] 57/200 batch 30/173 running_acc=80.7% last=test/precalculus/398.json correct=False
+2026-08-08 21:38:00,624 [INFO] archon.rerun_deepseek: [bare_deepseek] 62/200 batch 35/173 running_acc=80.6% last=test/geometry/843.json correct=True
+2026-08-08 21:39:37,819 [INFO] archon.rerun_deepseek: [bare_deepseek] 67/200 batch 40/173 running_acc=79.1% last=test/counting_and_probability/389.json correct=True
+2026-08-08 21:43:29,928 [INFO] archon.rerun_deepseek: [bare_deepseek] 72/200 batch 45/173 running_acc=77.8% last=test/counting_and_probability/803.json correct=True
+2026-08-08 21:45:17,475 [INFO] archon.rerun_deepseek: [bare_deepseek] 77/200 batch 50/173 running_acc=76.6% last=test/intermediate_algebra/337.json correct=True
+2026-08-08 21:46:34,754 [INFO] archon.rerun_deepseek: [bare_deepseek] 82/200 batch 55/173 running_acc=76.8% last=test/algebra/518.json correct=False
+2026-08-08 21:48:48,109 [INFO] archon.rerun_deepseek: [bare_deepseek] 87/200 batch 60/173 running_acc=78.2% last=test/counting_and_probability/230.json correct=True
+2026-08-08 21:50:49,195 [INFO] archon.rerun_deepseek: [bare_deepseek] 92/200 batch 65/173 running_acc=76.1% last=test/precalculus/902.json correct=False
+2026-08-08 21:53:07,419 [INFO] archon.rerun_deepseek: [bare_deepseek] 97/200 batch 70/173 running_acc=77.3% last=test/geometry/226.json correct=True
+2026-08-08 21:55:54,584 [INFO] archon.rerun_deepseek: [bare_deepseek] 102/200 batch 75/173 running_acc=77.5% last=test/prealgebra/1686.json correct=True
+2026-08-08 21:57:26,282 [INFO] archon.rerun_deepseek: [bare_deepseek] 107/200 batch 80/173 running_acc=76.6% last=test/prealgebra/1203.json correct=True
+2026-08-08 21:59:39,842 [INFO] archon.rerun_deepseek: [bare_deepseek] 112/200 batch 85/173 running_acc=76.8% last=test/geometry/465.json correct=False
+2026-08-08 22:01:17,813 [INFO] archon.rerun_deepseek: [bare_deepseek] 117/200 batch 90/173 running_acc=76.9% last=test/algebra/2046.json correct=True
+2026-08-08 22:02:37,819 [INFO] archon.rerun_deepseek: [bare_deepseek] 122/200 batch 95/173 running_acc=77.9% last=test/counting_and_probability/913.json correct=True
+2026-08-08 22:04:55,067 [INFO] archon.rerun_deepseek: [bare_deepseek] 127/200 batch 100/173 running_acc=78.7% last=test/algebra/858.json correct=True
+2026-08-08 22:07:01,293 [INFO] archon.rerun_deepseek: [bare_deepseek] 132/200 batch 105/173 running_acc=78.0% last=test/intermediate_algebra/2152.json correct=True
+2026-08-08 22:10:55,358 [INFO] archon.rerun_deepseek: [bare_deepseek] 137/200 batch 110/173 running_acc=77.4% last=test/number_theory/753.json correct=True
+2026-08-08 22:13:36,901 [INFO] archon.rerun_deepseek: [bare_deepseek] 142/200 batch 115/173 running_acc=77.5% last=test/algebra/849.json correct=True
+2026-08-08 22:15:12,356 [INFO] archon.rerun_deepseek: [bare_deepseek] 147/200 batch 120/173 running_acc=77.6% last=test/algebra/1796.json correct=True
+2026-08-08 22:17:23,545 [INFO] archon.rerun_deepseek: [bare_deepseek] 152/200 batch 125/173 running_acc=78.3% last=test/number_theory/45.json correct=True
+2026-08-08 22:19:55,777 [INFO] archon.rerun_deepseek: [bare_deepseek] 157/200 batch 130/173 running_acc=77.7% last=test/precalculus/768.json correct=False
+2026-08-08 22:21:15,916 [INFO] archon.rerun_deepseek: [bare_deepseek] 162/200 batch 135/173 running_acc=76.5% last=test/prealgebra/1252.json correct=True
+2026-08-08 22:22:44,213 [INFO] archon.rerun_deepseek: [bare_deepseek] 167/200 batch 140/173 running_acc=76.0% last=test/precalculus/1300.json correct=False
+2026-08-08 22:25:29,897 [INFO] archon.rerun_deepseek: [bare_deepseek] 172/200 batch 145/173 running_acc=76.7% last=test/geometry/221.json correct=True
+2026-08-08 22:27:43,020 [INFO] archon.rerun_deepseek: [bare_deepseek] 177/200 batch 150/173 running_acc=76.8% last=test/intermediate_algebra/956.json correct=False
+2026-08-08 22:29:54,740 [INFO] archon.rerun_deepseek: [bare_deepseek] 182/200 batch 155/173 running_acc=76.9% last=test/intermediate_algebra/1981.json correct=True
+2026-08-08 22:32:23,347 [INFO] archon.rerun_deepseek: [bare_deepseek] 187/200 batch 160/173 running_acc=77.0% last=test/intermediate_algebra/232.json correct=True
+2026-08-08 22:34:18,769 [INFO] archon.rerun_deepseek: [bare_deepseek] 192/200 batch 165/173 running_acc=77.6% last=test/algebra/2043.json correct=True
+2026-08-08 22:35:05,352 [INFO] archon.rerun_deepseek: [bare_deepseek] 197/200 batch 170/173 running_acc=78.2% last=test/algebra/435.json correct=True
+2026-08-08 22:39:18,757 [INFO] archon.rerun_deepseek: [bare_deepseek] 200/200 batch 173/173 running_acc=78.0% last=test/intermediate_algebra/558.json correct=False
+2026-08-08 22:39:18,765 [INFO] archon.rerun_deepseek: bare_deepseek_v4_flash accuracy=0.780 (156/200); session elapsed=4697.3s
+2026-08-08 22:39:18,771 [INFO] archon.rerun_deepseek: Archon_ITAS_best: 90.5% (181/200)
+2026-08-08 22:39:18,774 [INFO] archon.rerun_deepseek: bare_claude_opus_max: 91.5% (183/200)
+2026-08-08 22:39:18,779 [INFO] archon.rerun_deepseek: bare_grok: 93.5% (187/200)
+2026-08-08 22:39:18,781 [INFO] archon.rerun_deepseek: bare_deepseek_v4_flash: 78.0% (156/200)
+2026-08-08 22:39:18,994 [INFO] archon.rerun_deepseek: Wrote RESULTS.md
+FINAL RANKING:
+  1. bare_grok: 93.5% (187/200)
+  2. bare_claude_opus_max: 91.5% (183/200)
+  3. Archon_ITAS_best: 90.5% (181/200)
+  4. bare_deepseek_v4_flash: 78.0% (156/200)

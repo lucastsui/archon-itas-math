@@ -1,0 +1,26 @@
+{
+  "grok": {
+    "ok": true,
+    "latency_s": 2.9706790447235107,
+    "preview": "OK",
+    "error": null
+  },
+  "claude": {
+    "ok": true,
+    "latency_s": 4.6113269329071045,
+    "preview": "OK",
+    "error": null
+  },
+  "fable": {
+    "ok": true,
+    "latency_s": 4.776484966278076,
+    "preview": "OK",
+    "error": null
+  },
+  "deepseek": {
+    "ok": true,
+    "latency_s": 1.8779120445251465,
+    "preview": "We are asked to reply with exactly: OK. So the response should be just \"OK\".\n\nOK",
+    "error": null
+  }
+}

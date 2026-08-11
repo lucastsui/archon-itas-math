@@ -1,0 +1,209 @@
+2026-08-07 19:44:32,556 [INFO] archon.run_all: Smoke test: claude
+2026-08-07 19:44:35,560 [INFO] archon.run_all:   claude ok=True latency=3.0s preview='OK'
+2026-08-07 19:44:35,560 [INFO] archon.run_all: Smoke test: grok
+2026-08-07 19:44:38,562 [INFO] archon.run_all:   grok ok=True latency=3.0s preview='OK'
+2026-08-07 19:44:38,562 [INFO] archon.run_all: Smoke test: deepseek
+2026-08-07 19:44:40,438 [INFO] archon.run_all:   deepseek ok=True latency=1.9s preview='OK'
+2026-08-07 19:44:40,439 [INFO] archon.math_data: Downloading MATH from https://huggingface.co/datasets/HuggingFaceH4/MATH-500/resolve/main/test.jsonl
+2026-08-07 19:44:40,640 [INFO] archon.math_data: Loaded 500 MATH problems from ./data/math500_test.jsonl
+2026-08-07 19:44:40,641 [INFO] archon.run_all: Split: val=25 test=200
+2026-08-07 19:44:40,641 [INFO] archon.run_all: Starting ITAS with 10 trials on val n=25
+2026-08-07 19:44:45,184 [INFO] archon.itas: Trial 0: gen[grokx1+claudex1+deepseekx1] -> critic(claude) -> rank@top3(claude) -> fuse(claude)
+2026-08-07 20:43:43,487 [INFO] archon.itas: Trial 0 accuracy=0.960 (gen[grokx1+claudex1+deepseekx1] -> critic(claude) -> rank@top3(claude) -> fuse(claude))
+2026-08-07 20:43:43,508 [INFO] archon.itas: Trial 1: gen[grokx2+claudex2+deepseekx2] -> utests(claude) -> rank@top3(claude) -> verify(deepseek) -> fuse(claude)
+2026-08-07 23:59:30,831 [INFO] archon.itas: Trial 1 accuracy=0.960 (gen[grokx2+claudex2+deepseekx2] -> utests(claude) -> rank@top3(claude) -> verify(deepseek) -> fuse(claude))
+2026-08-07 23:59:30,859 [INFO] archon.itas: Trial 2: gen[claudex3] -> critic(claude) -> rank@top3(claude) -> fuse(claude)
+2026-08-08 00:49:23,562 [INFO] archon.itas: Trial 2 accuracy=0.920 (gen[claudex3] -> critic(claude) -> rank@top3(claude) -> fuse(claude))
+2026-08-08 00:49:23,590 [INFO] archon.itas: Trial 3: gen[claudex1+deepseekx1] -> critic(deepseek) -> rank@top3(deepseek) -> verify(claude) -> fuse(claude)
+2026-08-08 03:05:22,345 [INFO] archon.itas: Trial 3 accuracy=0.960 (gen[claudex1+deepseekx1] -> critic(deepseek) -> rank@top3(deepseek) -> verify(claude) -> fuse(claude))
+2026-08-08 03:05:22,371 [INFO] archon.itas: Trial 4: gen[claudex2] -> utests(deepseek)
+2026-08-08 04:12:48,119 [INFO] archon.itas: Trial 4 accuracy=0.960 (gen[claudex2] -> utests(deepseek))
+2026-08-08 04:12:48,140 [INFO] archon.itas: Trial 5: gen[deepseekx1] -> utests(grok) -> critic(deepseek) -> fuse(deepseek)
+2026-08-08 05:43:28,083 [INFO] archon.itas: Trial 5 accuracy=0.960 (gen[deepseekx1] -> utests(grok) -> critic(deepseek) -> fuse(deepseek))
+2026-08-08 05:43:28,116 [INFO] archon.itas: Trial 6: gen[grokx1+claudex1] -> rank@top5(claude) -> verify(claude) -> fuse(deepseek)
+2026-08-08 07:03:26,411 [INFO] archon.itas: Trial 6 accuracy=0.920 (gen[grokx1+claudex1] -> rank@top5(claude) -> verify(claude) -> fuse(deepseek))
+2026-08-08 07:03:26,445 [INFO] archon.itas: Trial 7: gen[claudex2] -> utests(grok) -> critic(grok) -> fuse(claude)
+<unknown>:1: SyntaxWarning: "\(" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\("? A raw string is also an option.
+<unknown>:1: SyntaxWarning: "\(" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\("? A raw string is also an option.
+<unknown>:1: SyntaxWarning: "\(" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\("? A raw string is also an option.
+<unknown>:1: SyntaxWarning: "\(" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\("? A raw string is also an option.
+<unknown>:1: SyntaxWarning: "\(" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\("? A raw string is also an option.
+<unknown>:1: SyntaxWarning: "\(" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\("? A raw string is also an option.
+2026-08-08 07:49:12,529 [INFO] archon.itas: Trial 7 accuracy=0.960 (gen[claudex2] -> utests(grok) -> critic(grok) -> fuse(claude))
+2026-08-08 07:49:12,557 [INFO] archon.itas: Trial 8: gen[grokx1+claudex1] -> utests(deepseek) -> critic(grok) -> rank@top5(grok) -> verify(grok) -> fuse(deepseek)
+<unknown>:1: SyntaxWarning: "\(" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\("? A raw string is also an option.
+<unknown>:1: SyntaxWarning: "\(" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\("? A raw string is also an option.
+<unknown>:1: SyntaxWarning: "\(" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\("? A raw string is also an option.
+2026-08-08 10:03:44,453 [INFO] archon.itas: Trial 8 accuracy=0.960 (gen[grokx1+claudex1] -> utests(deepseek) -> critic(grok) -> rank@top5(grok) -> verify(grok) -> fuse(deepseek))
+2026-08-08 10:03:44,480 [INFO] archon.itas: Trial 9: gen[grokx2+claudex2] -> rank@top2(grok) -> verify(claude) -> pick_top1
+2026-08-08 11:19:00,806 [INFO] archon.itas: Trial 9 accuracy=0.960 (gen[grokx2+claudex2] -> rank@top2(grok) -> verify(claude) -> pick_top1)
+2026-08-08 11:19:00,842 [INFO] archon.run_all: ITAS complete. Best val acc=0.960 arch=gen[grokx1+claudex1+deepseekx1] -> critic(claude) -> rank@top3(claude) -> fuse(claude)
+2026-08-08 11:19:00,842 [INFO] archon.run_all: === Evaluating Archon_ITAS_best on test n=200 ===
+2026-08-08 11:34:25,943 [INFO] archon.run_all: [Archon_ITAS_best] 5/200 correct_so_far=? last=True
+2026-08-08 11:48:29,644 [INFO] archon.run_all: [Archon_ITAS_best] 10/200 correct_so_far=? last=True
+2026-08-08 12:05:23,369 [INFO] archon.run_all: [Archon_ITAS_best] 15/200 correct_so_far=? last=True
+2026-08-08 12:34:07,595 [INFO] archon.run_all: [Archon_ITAS_best] 20/200 correct_so_far=? last=True
+2026-08-08 12:48:52,216 [INFO] archon.run_all: [Archon_ITAS_best] 25/200 correct_so_far=? last=True
+2026-08-08 13:09:01,036 [INFO] archon.run_all: [Archon_ITAS_best] 30/200 correct_so_far=? last=True
+2026-08-08 13:15:16,370 [INFO] archon.run_all: [Archon_ITAS_best] 35/200 correct_so_far=? last=True
+2026-08-08 13:21:09,625 [INFO] archon.run_all: [Archon_ITAS_best] 40/200 correct_so_far=? last=True
+2026-08-08 13:27:53,383 [INFO] archon.run_all: [Archon_ITAS_best] 45/200 correct_so_far=? last=True
+2026-08-08 13:37:21,161 [INFO] archon.run_all: [Archon_ITAS_best] 50/200 correct_so_far=? last=True
+2026-08-08 13:45:49,057 [INFO] archon.run_all: [Archon_ITAS_best] 55/200 correct_so_far=? last=False
+2026-08-08 13:56:51,693 [INFO] archon.run_all: [Archon_ITAS_best] 60/200 correct_so_far=? last=True
+2026-08-08 14:06:07,073 [INFO] archon.run_all: [Archon_ITAS_best] 65/200 correct_so_far=? last=True
+2026-08-08 14:12:16,779 [INFO] archon.run_all: [Archon_ITAS_best] 70/200 correct_so_far=? last=True
+2026-08-08 14:20:00,364 [INFO] archon.run_all: [Archon_ITAS_best] 75/200 correct_so_far=? last=True
+2026-08-08 14:26:16,250 [INFO] archon.run_all: [Archon_ITAS_best] 80/200 correct_so_far=? last=True
+2026-08-08 14:33:18,189 [INFO] archon.run_all: [Archon_ITAS_best] 85/200 correct_so_far=? last=False
+2026-08-08 14:41:31,859 [INFO] archon.run_all: [Archon_ITAS_best] 90/200 correct_so_far=? last=True
+2026-08-08 14:48:13,616 [INFO] archon.run_all: [Archon_ITAS_best] 95/200 correct_so_far=? last=True
+2026-08-08 14:55:22,306 [INFO] archon.run_all: [Archon_ITAS_best] 100/200 correct_so_far=? last=True
+2026-08-08 15:04:11,608 [INFO] archon.run_all: [Archon_ITAS_best] 105/200 correct_so_far=? last=True
+2026-08-08 15:12:21,945 [INFO] archon.run_all: [Archon_ITAS_best] 110/200 correct_so_far=? last=True
+2026-08-08 15:19:50,866 [INFO] archon.run_all: [Archon_ITAS_best] 115/200 correct_so_far=? last=True
+2026-08-08 15:26:26,747 [INFO] archon.run_all: [Archon_ITAS_best] 120/200 correct_so_far=? last=True
+2026-08-08 15:32:44,245 [INFO] archon.run_all: [Archon_ITAS_best] 125/200 correct_so_far=? last=True
+2026-08-08 15:40:42,723 [INFO] archon.run_all: [Archon_ITAS_best] 130/200 correct_so_far=? last=True
+2026-08-08 15:48:15,366 [INFO] archon.run_all: [Archon_ITAS_best] 135/200 correct_so_far=? last=True
+2026-08-08 15:58:26,389 [INFO] archon.run_all: [Archon_ITAS_best] 140/200 correct_so_far=? last=True
+2026-08-08 16:05:10,426 [INFO] archon.run_all: [Archon_ITAS_best] 145/200 correct_so_far=? last=True
+2026-08-08 16:11:25,716 [INFO] archon.run_all: [Archon_ITAS_best] 150/200 correct_so_far=? last=True
+2026-08-08 16:22:26,887 [INFO] archon.run_all: [Archon_ITAS_best] 155/200 correct_so_far=? last=True
+2026-08-08 16:27:42,955 [INFO] archon.run_all: [Archon_ITAS_best] 160/200 correct_so_far=? last=True
+2026-08-08 16:33:59,774 [INFO] archon.run_all: [Archon_ITAS_best] 165/200 correct_so_far=? last=True
+2026-08-08 16:40:13,211 [INFO] archon.run_all: [Archon_ITAS_best] 170/200 correct_so_far=? last=True
+2026-08-08 16:53:54,085 [INFO] archon.run_all: [Archon_ITAS_best] 175/200 correct_so_far=? last=False
+2026-08-08 17:01:56,819 [INFO] archon.run_all: [Archon_ITAS_best] 180/200 correct_so_far=? last=True
+2026-08-08 17:09:20,736 [INFO] archon.run_all: [Archon_ITAS_best] 185/200 correct_so_far=? last=True
+2026-08-08 17:16:39,048 [INFO] archon.run_all: [Archon_ITAS_best] 190/200 correct_so_far=? last=True
+2026-08-08 17:23:12,546 [INFO] archon.run_all: [Archon_ITAS_best] 195/200 correct_so_far=? last=True
+2026-08-08 17:32:46,159 [INFO] archon.run_all: [Archon_ITAS_best] 200/200 correct_so_far=? last=False
+2026-08-08 17:32:46,160 [INFO] archon.run_all: Archon_ITAS_best accuracy=0.905 (181/200) in 22425.3s
+2026-08-08 17:32:46,161 [INFO] archon.run_all: === Evaluating bare_claude_opus_max on test n=200 ===
+2026-08-08 17:33:59,946 [INFO] archon.run_all: [bare_claude_opus_max] 5/200 correct_so_far=? last=True
+2026-08-08 17:35:00,721 [INFO] archon.run_all: [bare_claude_opus_max] 10/200 correct_so_far=? last=True
+2026-08-08 17:36:19,330 [INFO] archon.run_all: [bare_claude_opus_max] 15/200 correct_so_far=? last=True
+2026-08-08 17:40:10,891 [INFO] archon.run_all: [bare_claude_opus_max] 20/200 correct_so_far=? last=True
+2026-08-08 17:41:43,484 [INFO] archon.run_all: [bare_claude_opus_max] 25/200 correct_so_far=? last=True
+2026-08-08 17:43:33,349 [INFO] archon.run_all: [bare_claude_opus_max] 30/200 correct_so_far=? last=True
+2026-08-08 17:44:39,269 [INFO] archon.run_all: [bare_claude_opus_max] 35/200 correct_so_far=? last=True
+2026-08-08 17:45:32,221 [INFO] archon.run_all: [bare_claude_opus_max] 40/200 correct_so_far=? last=True
+2026-08-08 17:46:43,296 [INFO] archon.run_all: [bare_claude_opus_max] 45/200 correct_so_far=? last=True
+2026-08-08 17:48:05,084 [INFO] archon.run_all: [bare_claude_opus_max] 50/200 correct_so_far=? last=True
+2026-08-08 17:49:05,730 [INFO] archon.run_all: [bare_claude_opus_max] 55/200 correct_so_far=? last=False
+2026-08-08 17:50:45,651 [INFO] archon.run_all: [bare_claude_opus_max] 60/200 correct_so_far=? last=True
+2026-08-08 17:52:07,233 [INFO] archon.run_all: [bare_claude_opus_max] 65/200 correct_so_far=? last=True
+2026-08-08 17:53:02,716 [INFO] archon.run_all: [bare_claude_opus_max] 70/200 correct_so_far=? last=True
+2026-08-08 17:54:32,404 [INFO] archon.run_all: [bare_claude_opus_max] 75/200 correct_so_far=? last=True
+2026-08-08 17:55:28,817 [INFO] archon.run_all: [bare_claude_opus_max] 80/200 correct_so_far=? last=True
+2026-08-08 17:56:37,204 [INFO] archon.run_all: [bare_claude_opus_max] 85/200 correct_so_far=? last=False
+2026-08-08 17:57:41,987 [INFO] archon.run_all: [bare_claude_opus_max] 90/200 correct_so_far=? last=True
+2026-08-08 17:58:39,659 [INFO] archon.run_all: [bare_claude_opus_max] 95/200 correct_so_far=? last=True
+2026-08-08 17:59:58,769 [INFO] archon.run_all: [bare_claude_opus_max] 100/200 correct_so_far=? last=True
+2026-08-08 18:01:23,520 [INFO] archon.run_all: [bare_claude_opus_max] 105/200 correct_so_far=? last=True
+2026-08-08 18:02:21,628 [INFO] archon.run_all: [bare_claude_opus_max] 110/200 correct_so_far=? last=True
+2026-08-08 18:03:13,726 [INFO] archon.run_all: [bare_claude_opus_max] 115/200 correct_so_far=? last=True
+2026-08-08 18:04:10,185 [INFO] archon.run_all: [bare_claude_opus_max] 120/200 correct_so_far=? last=True
+2026-08-08 18:05:05,473 [INFO] archon.run_all: [bare_claude_opus_max] 125/200 correct_so_far=? last=True
+2026-08-08 18:06:09,733 [INFO] archon.run_all: [bare_claude_opus_max] 130/200 correct_so_far=? last=True
+2026-08-08 18:07:26,093 [INFO] archon.run_all: [bare_claude_opus_max] 135/200 correct_so_far=? last=True
+2026-08-08 18:08:56,423 [INFO] archon.run_all: [bare_claude_opus_max] 140/200 correct_so_far=? last=True
+2026-08-08 18:10:10,436 [INFO] archon.run_all: [bare_claude_opus_max] 145/200 correct_so_far=? last=True
+2026-08-08 18:11:09,731 [INFO] archon.run_all: [bare_claude_opus_max] 150/200 correct_so_far=? last=True
+2026-08-08 18:12:54,758 [INFO] archon.run_all: [bare_claude_opus_max] 155/200 correct_so_far=? last=True
+2026-08-08 18:13:37,353 [INFO] archon.run_all: [bare_claude_opus_max] 160/200 correct_so_far=? last=True
+2026-08-08 18:14:40,503 [INFO] archon.run_all: [bare_claude_opus_max] 165/200 correct_so_far=? last=True
+2026-08-08 18:15:39,212 [INFO] archon.run_all: [bare_claude_opus_max] 170/200 correct_so_far=? last=True
+2026-08-08 18:18:18,043 [INFO] archon.run_all: [bare_claude_opus_max] 175/200 correct_so_far=? last=False
+2026-08-08 18:19:16,850 [INFO] archon.run_all: [bare_claude_opus_max] 180/200 correct_so_far=? last=True
+2026-08-08 18:20:10,829 [INFO] archon.run_all: [bare_claude_opus_max] 185/200 correct_so_far=? last=True
+2026-08-08 18:21:18,572 [INFO] archon.run_all: [bare_claude_opus_max] 190/200 correct_so_far=? last=True
+2026-08-08 18:22:13,777 [INFO] archon.run_all: [bare_claude_opus_max] 195/200 correct_so_far=? last=True
+2026-08-08 18:23:42,378 [INFO] archon.run_all: [bare_claude_opus_max] 200/200 correct_so_far=? last=False
+2026-08-08 18:23:42,379 [INFO] archon.run_all: bare_claude_opus_max accuracy=0.915 (183/200) in 3056.2s
+2026-08-08 18:23:42,380 [INFO] archon.run_all: === Evaluating bare_grok on test n=200 ===
+2026-08-08 18:25:21,589 [INFO] archon.run_all: [bare_grok] 5/200 correct_so_far=? last=True
+2026-08-08 18:26:54,586 [INFO] archon.run_all: [bare_grok] 10/200 correct_so_far=? last=True
+2026-08-08 18:29:09,782 [INFO] archon.run_all: [bare_grok] 15/200 correct_so_far=? last=True
+2026-08-08 18:38:50,274 [INFO] archon.run_all: [bare_grok] 20/200 correct_so_far=? last=True
+2026-08-08 18:41:22,092 [INFO] archon.run_all: [bare_grok] 25/200 correct_so_far=? last=True
+2026-08-08 18:44:49,250 [INFO] archon.run_all: [bare_grok] 30/200 correct_so_far=? last=True
+2026-08-08 18:46:03,690 [INFO] archon.run_all: [bare_grok] 35/200 correct_so_far=? last=True
+2026-08-08 18:46:55,884 [INFO] archon.run_all: [bare_grok] 40/200 correct_so_far=? last=True
+2026-08-08 18:48:09,523 [INFO] archon.run_all: [bare_grok] 45/200 correct_so_far=? last=True
+2026-08-08 18:51:32,669 [INFO] archon.run_all: [bare_grok] 50/200 correct_so_far=? last=True
+2026-08-08 18:53:02,093 [INFO] archon.run_all: [bare_grok] 55/200 correct_so_far=? last=True
+2026-08-08 18:55:41,730 [INFO] archon.run_all: [bare_grok] 60/200 correct_so_far=? last=True
+2026-08-08 18:58:52,807 [INFO] archon.run_all: [bare_grok] 65/200 correct_so_far=? last=True
+2026-08-08 19:00:27,832 [INFO] archon.run_all: [bare_grok] 70/200 correct_so_far=? last=True
+2026-08-08 19:02:57,292 [INFO] archon.run_all: [bare_grok] 75/200 correct_so_far=? last=True
+2026-08-08 19:04:21,031 [INFO] archon.run_all: [bare_grok] 80/200 correct_so_far=? last=True
+2026-08-08 19:05:55,541 [INFO] archon.run_all: [bare_grok] 85/200 correct_so_far=? last=True
+2026-08-08 19:07:30,345 [INFO] archon.run_all: [bare_grok] 90/200 correct_so_far=? last=True
+2026-08-08 19:08:51,456 [INFO] archon.run_all: [bare_grok] 95/200 correct_so_far=? last=True
+2026-08-08 19:10:33,590 [INFO] archon.run_all: [bare_grok] 100/200 correct_so_far=? last=True
+2026-08-08 19:13:34,560 [INFO] archon.run_all: [bare_grok] 105/200 correct_so_far=? last=True
+2026-08-08 19:15:25,293 [INFO] archon.run_all: [bare_grok] 110/200 correct_so_far=? last=True
+2026-08-08 19:16:27,211 [INFO] archon.run_all: [bare_grok] 115/200 correct_so_far=? last=True
+2026-08-08 19:17:37,299 [INFO] archon.run_all: [bare_grok] 120/200 correct_so_far=? last=True
+2026-08-08 19:18:37,536 [INFO] archon.run_all: [bare_grok] 125/200 correct_so_far=? last=True
+2026-08-08 19:20:58,147 [INFO] archon.run_all: [bare_grok] 130/200 correct_so_far=? last=True
+2026-08-08 19:23:40,594 [INFO] archon.run_all: [bare_grok] 135/200 correct_so_far=? last=True
+2026-08-08 19:26:14,937 [INFO] archon.run_all: [bare_grok] 140/200 correct_so_far=? last=True
+2026-08-08 19:27:12,375 [INFO] archon.run_all: [bare_grok] 145/200 correct_so_far=? last=True
+2026-08-08 19:28:24,775 [INFO] archon.run_all: [bare_grok] 150/200 correct_so_far=? last=True
+2026-08-08 19:31:02,976 [INFO] archon.run_all: [bare_grok] 155/200 correct_so_far=? last=True
+2026-08-08 19:31:49,973 [INFO] archon.run_all: [bare_grok] 160/200 correct_so_far=? last=True
+2026-08-08 19:32:51,136 [INFO] archon.run_all: [bare_grok] 165/200 correct_so_far=? last=True
+2026-08-08 19:34:12,029 [INFO] archon.run_all: [bare_grok] 170/200 correct_so_far=? last=True
+2026-08-08 19:37:19,704 [INFO] archon.run_all: [bare_grok] 175/200 correct_so_far=? last=False
+2026-08-08 19:39:40,518 [INFO] archon.run_all: [bare_grok] 180/200 correct_so_far=? last=True
+2026-08-08 19:41:44,539 [INFO] archon.run_all: [bare_grok] 185/200 correct_so_far=? last=True
+2026-08-08 19:43:03,904 [INFO] archon.run_all: [bare_grok] 190/200 correct_so_far=? last=True
+2026-08-08 19:44:14,244 [INFO] archon.run_all: [bare_grok] 195/200 correct_so_far=? last=True
+2026-08-08 19:46:43,129 [INFO] archon.run_all: [bare_grok] 200/200 correct_so_far=? last=False
+2026-08-08 19:46:43,129 [INFO] archon.run_all: bare_grok accuracy=0.935 (187/200) in 4980.7s
+2026-08-08 19:46:43,130 [INFO] archon.run_all: === Evaluating bare_deepseek_v4_flash on test n=200 ===
+2026-08-08 19:46:43,208 [INFO] archon.run_all: [bare_deepseek_v4_flash] 5/200 correct_so_far=? last=False
+2026-08-08 19:46:43,241 [INFO] archon.run_all: [bare_deepseek_v4_flash] 10/200 correct_so_far=? last=False
+2026-08-08 19:46:43,301 [INFO] archon.run_all: [bare_deepseek_v4_flash] 15/200 correct_so_far=? last=False
+2026-08-08 19:46:43,522 [INFO] archon.run_all: [bare_deepseek_v4_flash] 20/200 correct_so_far=? last=False
+2026-08-08 19:46:43,583 [INFO] archon.run_all: [bare_deepseek_v4_flash] 25/200 correct_so_far=? last=False
+2026-08-08 19:46:43,620 [INFO] archon.run_all: [bare_deepseek_v4_flash] 30/200 correct_so_far=? last=False
+2026-08-08 19:46:43,661 [INFO] archon.run_all: [bare_deepseek_v4_flash] 35/200 correct_so_far=? last=False
+2026-08-08 19:46:43,722 [INFO] archon.run_all: [bare_deepseek_v4_flash] 40/200 correct_so_far=? last=False
+2026-08-08 19:46:43,767 [INFO] archon.run_all: [bare_deepseek_v4_flash] 45/200 correct_so_far=? last=False
+2026-08-08 19:46:44,049 [INFO] archon.run_all: [bare_deepseek_v4_flash] 50/200 correct_so_far=? last=False
+2026-08-08 19:46:44,096 [INFO] archon.run_all: [bare_deepseek_v4_flash] 55/200 correct_so_far=? last=False
+2026-08-08 19:46:44,129 [INFO] archon.run_all: [bare_deepseek_v4_flash] 60/200 correct_so_far=? last=False
+2026-08-08 19:46:44,160 [INFO] archon.run_all: [bare_deepseek_v4_flash] 65/200 correct_so_far=? last=False
+2026-08-08 19:46:44,214 [INFO] archon.run_all: [bare_deepseek_v4_flash] 70/200 correct_so_far=? last=False
+2026-08-08 19:46:44,246 [INFO] archon.run_all: [bare_deepseek_v4_flash] 75/200 correct_so_far=? last=False
+2026-08-08 19:46:44,276 [INFO] archon.run_all: [bare_deepseek_v4_flash] 80/200 correct_so_far=? last=False
+2026-08-08 19:46:44,330 [INFO] archon.run_all: [bare_deepseek_v4_flash] 85/200 correct_so_far=? last=False
+2026-08-08 19:46:44,361 [INFO] archon.run_all: [bare_deepseek_v4_flash] 90/200 correct_so_far=? last=False
+2026-08-08 19:46:44,585 [INFO] archon.run_all: [bare_deepseek_v4_flash] 95/200 correct_so_far=? last=False
+2026-08-08 19:46:44,623 [INFO] archon.run_all: [bare_deepseek_v4_flash] 100/200 correct_so_far=? last=False
+2026-08-08 19:46:44,656 [INFO] archon.run_all: [bare_deepseek_v4_flash] 105/200 correct_so_far=? last=False
+2026-08-08 19:46:44,690 [INFO] archon.run_all: [bare_deepseek_v4_flash] 110/200 correct_so_far=? last=False
+2026-08-08 19:46:44,757 [INFO] archon.run_all: [bare_deepseek_v4_flash] 115/200 correct_so_far=? last=False
+2026-08-08 19:46:44,798 [INFO] archon.run_all: [bare_deepseek_v4_flash] 120/200 correct_so_far=? last=False
+2026-08-08 19:46:44,850 [INFO] archon.run_all: [bare_deepseek_v4_flash] 125/200 correct_so_far=? last=False
+2026-08-08 19:46:45,117 [INFO] archon.run_all: [bare_deepseek_v4_flash] 130/200 correct_so_far=? last=False
+2026-08-08 19:46:45,177 [INFO] archon.run_all: [bare_deepseek_v4_flash] 135/200 correct_so_far=? last=False
+2026-08-08 19:46:45,220 [INFO] archon.run_all: [bare_deepseek_v4_flash] 140/200 correct_so_far=? last=False
+2026-08-08 19:46:45,261 [INFO] archon.run_all: [bare_deepseek_v4_flash] 145/200 correct_so_far=? last=False
+2026-08-08 19:46:45,295 [INFO] archon.run_all: [bare_deepseek_v4_flash] 150/200 correct_so_far=? last=False
+2026-08-08 19:46:45,355 [INFO] archon.run_all: [bare_deepseek_v4_flash] 155/200 correct_so_far=? last=False
+2026-08-08 19:46:45,391 [INFO] archon.run_all: [bare_deepseek_v4_flash] 160/200 correct_so_far=? last=False
+2026-08-08 19:46:45,456 [INFO] archon.run_all: [bare_deepseek_v4_flash] 165/200 correct_so_far=? last=False
+2026-08-08 19:46:45,659 [INFO] archon.run_all: [bare_deepseek_v4_flash] 170/200 correct_so_far=? last=False
+2026-08-08 19:46:45,697 [INFO] archon.run_all: [bare_deepseek_v4_flash] 175/200 correct_so_far=? last=False
+2026-08-08 19:46:45,758 [INFO] archon.run_all: [bare_deepseek_v4_flash] 180/200 correct_so_far=? last=False
+2026-08-08 19:46:45,805 [INFO] archon.run_all: [bare_deepseek_v4_flash] 185/200 correct_so_far=? last=False
+2026-08-08 19:46:45,872 [INFO] archon.run_all: [bare_deepseek_v4_flash] 190/200 correct_so_far=? last=False
+2026-08-08 19:46:45,911 [INFO] archon.run_all: [bare_deepseek_v4_flash] 195/200 correct_so_far=? last=False
+2026-08-08 19:46:46,206 [INFO] archon.run_all: [bare_deepseek_v4_flash] 200/200 correct_so_far=? last=False
+2026-08-08 19:46:46,206 [INFO] archon.run_all: bare_deepseek_v4_flash accuracy=0.000 (0/200) in 3.1s
+2026-08-08 19:46:48,596 [INFO] archon.run_all: Done. See ./RESULTS.md

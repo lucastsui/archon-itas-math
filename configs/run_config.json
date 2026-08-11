@@ -1,0 +1,18 @@
+{
+  "seed": 42,
+  "math_source": "https://huggingface.co/datasets/HuggingFaceH4/MATH-500/resolve/main/test.jsonl",
+  "itas_val_size": 25,
+  "test_size": 200,
+  "itas_trials": 10,
+  "itas_timeout_hours": 48,
+  "max_workers": 3,
+  "temperature": 0.7,
+  "max_tokens": 4096,
+  "deepseek_base_url": "http://127.0.0.1:8080/v1",
+  "deepseek_model": "deepseek-v4-flash",
+  "claude_model": "opus",
+  "claude_effort": "max",
+  "grok_model": "grok-4.5",
+  "models": ["grok", "claude", "deepseek"],
+  "math_system_prompt": "Solve the following mathematics competition problem carefully. Show your reasoning step by step. Put the final answer after the reasoning, and enclose the final answer in \\boxed{}."
+}
